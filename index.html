@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>zainab Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav">
+<div class="container">
+<a class="navbar-brand">zainab</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+<li class="nav-item">
+<button class="btn btn-sm btn-light ms-3" onclick="toggleMode()">🌙</button>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- HERO -->
+<header id="home" class="hero">
+<div class="container text-center">
+
+<h1 class="fade-in">Hello, I'm zainab</h1>
+<p class="fade-in delay">Creative Designer & Developer</p>
+
+<a href="#projects" class="btn btn-primary mt-3 fade-in delay2">See My Work</a>
+
+<!-- SVG Graphic -->
+<svg class="wave" viewBox="0 0 1440 320">
+<path fill="#ffffff" fill-opacity="1"
+d="M0,192L60,170.7C120,149,240,107,360,112C480,117,600,171,720,181.3C840,192,960,160,1080,138.7C1200,117,1320,107,1380,101.3L1440,96V320H0Z"></path>
+</svg>
+
+</div>
+</header>
+
+
+<!-- ABOUT -->
+<section id="about" class="container py-5">
+<div class="row align-items-center">
+
+<div class="col-md-6">
+<img src="profile.jpg" class="img-fluid rounded shadow">
+</div>
+
+<div class="col-md-6">
+<h2>About Me</h2>
+<p>
+I am zainab, passionate about coding, design and creativity.
+I enjoy building modern websites and learning new skills every day.
+</p>
+
+<ul>
+<li>🌐 Web learner</li>
+<li>🎨 Creative thinker</li>
+<li>🚀 Future developer</li>
+</ul>
+
+<p class="color-info">
+Color Theme: Blue Gradient → calm, modern, professional feeling.
+</p>
+
+</div>
+</div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="projects-section">
+<div class="container text-center">
+<h2 class="mb-5">Projects</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card project-card">
+<div class="card-body">
+<h5>Landing Page</h5>
+<p>Responsive Bootstrap layout.</p>
+<button class="btn btn-outline-primary">View</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card">
+<div class="card-body">
+<h5>Navigation UI</h5>
+<p>Modern animated navbar.</p>
+<button class="btn btn-outline-primary">View</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card">
+<div class="card-body">
+<h5>Flexbox Design</h5>
+<p>Layout practice project.</p>
+<button class="btn btn-outline-primary">View</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="container py-5">
+<h2 class="text-center mb-4">Contact Me</h2>
+
+<form class="row g-3">
+
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Name">
+</div>
+
+<div class="col-md-6">
+<input type="email" class="form-control" placeholder="Email">
+</div>
+
+<div class="col-12">
+<textarea class="form-control" rows="4" placeholder="Message"></textarea>
+</div>
+
+<div class="text-center">
+<button class="btn btn-success px-5">Send</button>
+</div>
+
+</form>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center p-3">
+© 2026 zainab Portfolio
+</footer>
+
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("dark");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
